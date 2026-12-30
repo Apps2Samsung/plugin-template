@@ -10,6 +10,14 @@ words or colours there and every TV follows within minutes. Nobody has to releas
 
 No terminal: everything below is clicking on GitHub. It takes about five minutes.
 
+## What it looks like
+
+![Where each field of plugin.json shows: your card in the catalog, and your space behind it](mockup.svg)
+
+A sketch, not a screenshot: it uses the values in this template's `plugin.json`, so you can see
+which field ends up where. The real screens differ a little between the TV, the desktop and the
+phone.
+
 > **What a plugin is not.** It does not add apps. Your space shows the catalog apps of one
 > category; the apps themselves come into the catalog through
 > [tizen-community-packages](https://github.com/Apps2Samsung/tizen-community-packages), or through

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Where each field of plugin.json shows: the card in the catalog and your space</title>
+<rect width="1280" height="820" rx="18" fill="#0B0D10"/>
+<text x="40" y="52" font-size="24" font-weight="700" fill="#FFFFFF">Where each field of plugin.json shows</text>
+<text x="40" y="78" font-size="14" fill="#9AA6B4">A sketch with the template's own values. The yellow names are the fields in your file.</text>
+<text x="40" y="128" font-size="17" font-weight="700" fill="#FFFFFF">1. Your card in the catalog</text>
+<text x="60" y="166" font-size="14" font-weight="700" fill="#9AA6B4">Hubs</text>
+<rect x="60" y="180" width="280" height="176" rx="12" fill="#101418" stroke="#5AC8FA" stroke-width="1.5"/>
+<rect x="76" y="196" width="44" height="44" rx="10" fill="#161B21"/>
+<text x="98" y="225" font-size="18" font-weight="700" fill="#5AC8FA" text-anchor="middle">MS</text>
+<text x="76" y="270" font-size="17" font-weight="700" fill="#FFFFFF">My space</text>
+<text x="76" y="292" font-size="12" fill="#9AA6B4">One line under the name · 3 apps</text>
+<rect x="76" y="306" width="92" height="22" rx="11" fill="#1B222B"/>
+<text x="122" y="321" font-size="11" fill="#5AC8FA" text-anchor="middle">Your badge</text>
+<line x1="124" y1="218" x2="382" y2="218" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="124" cy="218" r="3" fill="#FFD60A"/>
+<text x="390" y="223" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">mark</text>
+<line x1="160" y1="264" x2="382" y2="264" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="160" cy="264" r="3" fill="#FFD60A"/>
+<text x="390" y="269" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">name</text>
+<line x1="262" y1="288" x2="382" y2="288" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="262" cy="288" r="3" fill="#FFD60A"/>
+<text x="390" y="293" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">tagline</text>
+<line x1="172" y1="317" x2="382" y2="317" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="172" cy="317" r="3" fill="#FFD60A"/>
+<text x="390" y="322" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">badge</text>
+
+<line x1="340" y1="345" x2="382" y2="345" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="340" cy="345" r="3" fill="#FFD60A"/>
+<text x="390" y="350" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">colors.accent</text>
+<text x="390" y="367" font-size="12" fill="#9AA6B4">the edge and the mark</text>
+<line x1="200" y1="356" x2="200" y2="386" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/><circle cx="200" cy="350" r="3" fill="#FFD60A"/>
+<text x="200" y="404" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A" text-anchor="middle">colors.ground</text>
+<text x="60" y="452" font-size="13" fill="#9AA6B4">A tap or OK on the card opens your space.</text>
+<text x="60" y="472" font-size="13" fill="#9AA6B4">Your apps are behind the card, not in the other rows.</text>
+<text x="60" y="492" font-size="13" fill="#9AA6B4">A search still finds them.</text>
+<text x="40" y="560" font-size="17" font-weight="700" fill="#FFFFFF">Your colours</text>
+<rect x="60" y="582" width="26" height="26" rx="6" fill="#101418" stroke="#3A4250" stroke-width="1"/>
+<text x="96" y="594" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">ground</text>
+<text x="96" y="609" font-size="11" fill="#9AA6B4">#101418</text>
+<rect x="290" y="582" width="26" height="26" rx="6" fill="#1B222B" stroke="#3A4250" stroke-width="1"/>
+<text x="326" y="594" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">panel</text>
+<text x="326" y="609" font-size="11" fill="#9AA6B4">#1B222B</text>
+<rect x="60" y="622" width="26" height="26" rx="6" fill="#27313D" stroke="#3A4250" stroke-width="1"/>
+<text x="96" y="634" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">panelFocus</text>
+<text x="96" y="649" font-size="11" fill="#9AA6B4">#27313D</text>
+<rect x="290" y="622" width="26" height="26" rx="6" fill="#5AC8FA" stroke="#3A4250" stroke-width="1"/>
+<text x="326" y="634" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">accent</text>
+<text x="326" y="649" font-size="11" fill="#9AA6B4">#5AC8FA</text>
+<rect x="60" y="662" width="26" height="26" rx="6" fill="#0A84FF" stroke="#3A4250" stroke-width="1"/>
+<text x="96" y="674" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">accentStrong</text>
+<text x="96" y="689" font-size="11" fill="#9AA6B4">#0A84FF</text>
+<rect x="290" y="662" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#3A4250" stroke-width="1"/>
+<text x="326" y="674" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">text</text>
+<text x="326" y="689" font-size="11" fill="#9AA6B4">#FFFFFF</text>
+<rect x="60" y="702" width="26" height="26" rx="6" fill="#C8D0DA" stroke="#3A4250" stroke-width="1"/>
+<text x="96" y="714" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">body</text>
+<text x="96" y="729" font-size="11" fill="#9AA6B4">#C8D0DA</text>
+<rect x="290" y="702" width="26" height="26" rx="6" fill="#9AA6B4" stroke="#3A4250" stroke-width="1"/>
+<text x="326" y="714" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">muted</text>
+<text x="326" y="729" font-size="11" fill="#9AA6B4">#9AA6B4</text>
+<rect x="60" y="742" width="26" height="26" rx="6" fill="#161B21" stroke="#3A4250" stroke-width="1"/>
+<text x="96" y="754" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FFD60A">markGround</text>
+<text x="96" y="769" font-size="11" fill="#9AA6B4">#161B21</text>
+<text x="560" y="128" font-size="17" font-weight="700" fill="#FFFFFF">2. Your space</text>
+<rect x="580" y="150" width="440" height="548" rx="14" fill="#101418"/>
+<rect x="600" y="168" width="172" height="30" rx="15" fill="#1B222B"/>
+<text x="616" y="188" font-size="13" fill="#FFFFFF">‹ Back to the catalog</text>
+<rect x="600" y="216" width="56" height="56" rx="13" fill="#161B21"/>
+<text x="628" y="252" font-size="22" font-weight="700" fill="#5AC8FA" text-anchor="middle">MS</text>
+<text x="672" y="227" font-size="10" letter-spacing="0.6" fill="#9AA6B4">IN APPS2SAMSUNG</text>
+<text x="672" y="254" font-size="24" font-weight="700" fill="#FFFFFF">My space</text>
+<text x="672" y="277" font-size="13" fill="#C8D0DA">What this space is, in your own words.</text>
+<text x="672" y="295" font-size="13" fill="#C8D0DA">Up to 400 characters.</text>
+<text x="600" y="340" font-size="13" font-weight="700" fill="#9AA6B4">Apps in My space · 3</text>
+<rect x="600" y="354" width="400" height="198" rx="12" fill="#1B222B"/>
+<rect x="616" y="365" width="44" height="44" rx="10" fill="#27313D"/>
+<text x="638" y="394" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">F</text>
+<text x="672" y="384" font-size="14" font-weight="700" fill="#FFFFFF">First app</text>
+<text x="672" y="402" font-size="12" fill="#9AA6B4">An app of the catalog, in your category</text>
+<rect x="616" y="431" width="44" height="44" rx="10" fill="#27313D"/>
+<text x="638" y="460" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="672" y="450" font-size="14" font-weight="700" fill="#FFFFFF">Second app</text>
+<text x="672" y="468" font-size="12" fill="#9AA6B4">An app of the catalog, in your category</text>
+<line x1="616" y1="420" x2="1000" y2="420" stroke="#27313D" stroke-width="1"/>
+<rect x="616" y="497" width="44" height="44" rx="10" fill="#27313D"/>
+<text x="638" y="526" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">T</text>
+<text x="672" y="516" font-size="14" font-weight="700" fill="#FFFFFF">Third app</text>
+<text x="672" y="534" font-size="12" fill="#9AA6B4">An app of the catalog, in your category</text>
+<line x1="616" y1="486" x2="1000" y2="486" stroke="#27313D" stroke-width="1"/>
+<rect x="600" y="568" width="400" height="110" rx="10" fill="none" stroke="#5AC8FA" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="800" y="619" font-size="13" fill="#C8D0DA" text-anchor="middle">Your own code draws here (plugin.js)</text>
+<text x="800" y="639" font-size="12" fill="#9AA6B4" text-anchor="middle">Optional. On the TV only.</text>
+<line x1="1020" y1="176" x2="1044" y2="176" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="1020" cy="176" r="3" fill="#FFD60A"/>
+<text x="1052" y="181" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">colors.ground</text>
+<line x1="790" y1="246" x2="1044" y2="246" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="790" cy="246" r="3" fill="#FFD60A"/>
+<text x="1052" y="251" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">name</text>
+<line x1="925" y1="282" x2="1044" y2="282" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="925" cy="282" r="3" fill="#FFD60A"/>
+<text x="1052" y="287" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">description</text>
+<line x1="745" y1="336" x2="1044" y2="336" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="745" cy="336" r="3" fill="#FFD60A"/>
+<text x="1052" y="341" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">heading</text>
+<line x1="1000" y1="420" x2="1044" y2="420" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="1000" cy="420" r="3" fill="#FFD60A"/>
+<text x="1052" y="425" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">category</text>
+<text x="1052" y="442" font-size="12" fill="#9AA6B4">which catalog apps show here</text>
+<line x1="1000" y1="500" x2="1044" y2="500" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="1000" cy="500" r="3" fill="#FFD60A"/>
+<text x="1052" y="505" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">colors.panel</text>
+<text x="1052" y="522" font-size="12" fill="#9AA6B4">and panelFocus for the lines</text>
+<line x1="1000" y1="622" x2="1044" y2="622" stroke="#FFD60A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="1000" cy="622" r="3" fill="#FFD60A"/>
+<text x="1052" y="627" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#FFD60A">script</text>
+<text x="1052" y="644" font-size="12" fill="#9AA6B4">view.height sets the room</text>
+<text x="560" y="730" font-size="13" fill="#9AA6B4">text, body and muted colour the name, your words and the small lines.</text>
+<text x="560" y="750" font-size="13" fill="#9AA6B4">Shown on the TV in TV-Store, and in Apps2Samsung on the desktop and the phone.</text>
+<text x="560" y="770" font-size="13" fill="#9AA6B4">The layout differs a little per screen; the fields are the same.</text>
+</svg>
