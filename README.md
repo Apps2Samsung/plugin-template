@@ -100,6 +100,21 @@ TV-Store. It runs on the TV only; Apps2Samsung on the desktop and the phone neve
 
 Not using it? Delete `plugin.js`.
 
+## An installer on the TV (another kind of plugin)
+
+Not what most people are here for. A space, above, installs nothing. If you make a program that
+runs **on the TV itself** and can install apps there (a rooted set's package broker, say), TV-Store
+0.3.80 and newer can hand its installs to it. That is not a `plugin.json`: your program answers
+TV-Store on a socket on the TV, in a small protocol with four calls, and the person at the TV
+turns it on under **Settings > Plugins**.
+
+[`installer/installer.js`](installer/installer.js) is an example that runs, about a hundred lines
+of Node: the protocol in its lower half, the part that is yours in its upper half. It installs
+nothing as it stands. The protocol itself is in
+[An installer on the TV](https://github.com/Apps2Samsung/TV-Store/blob/main/docs/plugins.md#an-installer-on-the-tv).
+
+Only making a space? Delete the `installer` folder.
+
 ## When something is off
 
 - **"That is not a plugin: ..."** The sentence after it names the rule your file breaks: a missing
