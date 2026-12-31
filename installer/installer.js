@@ -1,4 +1,5 @@
-// An installer on the TV: the second kind of plugin. See docs/plugins.md, "An installer on the TV".
+// An installer on the TV: the second kind of plugin. The protocol is in TV-Store's docs:
+// https://github.com/Apps2Samsung/TV-Store/blob/main/docs/plugins.md#an-installer-on-the-tv
 //
 // This is a program that runs on the TV itself, as root, and answers TV-Store on a socket. It is
 // not fetched from anywhere and it has no plugin.json: whoever listens on the socket is the
